@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f5f5f5" rx="10" ry="10"/>
+  
+  <!-- Person with Clothes on Fire -->
+  <circle cx="150" cy="100" r="25" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  <rect x="135" y="125" width="30" height="60" fill="#2196f3" stroke="#333" stroke-width="1"/>
+  <line x1="135" y1="140" x2="115" y2="160" stroke="#333" stroke-width="2"/>
+  <line x1="165" y1="140" x2="185" y2="160" stroke="#333" stroke-width="2"/>
+  <line x1="135" y1="185" x2="125" y2="215" stroke="#333" stroke-width="2"/>
+  <line x1="165" y1="185" x2="175" y2="215" stroke="#333" stroke-width="2"/>
+  
+  <!-- Fire on Clothes -->
+  <path d="M135,150 Q145,130 155,150 Q165,130 175,150" fill="#f44336" stroke="#ff7043" stroke-width="1"/>
+  <path d="M140,145 Q150,130 160,145" fill="#ff9800" stroke="#ffab40" stroke-width="1"/>
+  <path d="M145,140 Q150,130 155,140" fill="#ffeb3b" stroke="#fff176" stroke-width="1"/>
+  
+  <!-- Expressions of Panic -->
+  <circle cx="140" cy="95" r="3" fill="#333"/>
+  <circle cx="160" cy="95" r="3" fill="#333"/>
+  <path d="M140,110 Q150,115 160,110" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <!-- Stop, Drop, and Roll Demonstration -->
+  <!-- Step 1: Stop -->
+  <circle cx="300" cy="80" r="30" fill="#e0e0e0" stroke="#333" stroke-width="1"/>
+  <text x="300" y="85" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">STOP</text>
+  <circle cx="300" cy="80" r="20" fill="none" stroke="#f44336" stroke-width="2"/>
+  <line x1="285" y1="65" x2="315" y2="95" stroke="#f44336" stroke-width="2"/>
+  
+  <!-- Person Standing -->
+  <circle cx="300" cy="130" r="15" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  <rect x="290" y="145" width="20" height="40" fill="#4caf50" stroke="#333" stroke-width="1"/>
+  <line x1="290" y1="155" x2="270" y2="165" stroke="#333" stroke-width="2"/>
+  <line x1="310" y1="155" x2="330" y2="165" stroke="#333" stroke-width="2"/>
+  <line x1="290" y1="185" x2="280" y2="205" stroke="#333" stroke-width="2"/>
+  <line x1="310" y1="185" x2="320" y2="205" stroke="#333" stroke-width="2"/>
+  
+  <!-- Step 2: Drop -->
+  <circle cx="230" cy="180" r="30" fill="#e0e0e0" stroke="#333" stroke-width="1"/>
+  <text x="230" y="185" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">DROP</text>
+  <path d="M230,160 L230,200" stroke="#f44336" stroke-width="2"/>
+  <polygon points="230,200 225,190 235,190" fill="#f44336"/>
+  
+  <!-- Person Dropping -->
+  <circle cx="230" cy="230" r="15" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  <rect x="220" y="245" width="20" height="30" fill="#4caf50" stroke="#333" stroke-width="1" transform="rotate(45, 230, 245)"/>
+  <line x1="215" y1="245" x2="200" y2="235" stroke="#333" stroke-width="2"/>
+  <line x1="245" y1="245" x2="260" y2="235" stroke="#333" stroke-width="2"/>
+  <line x1="220" y1="265" x2="210" y2="280" stroke="#333" stroke-width="2"/>
+  <line x1="240" y1="265" x2="250" y2="280" stroke="#333" stroke-width="2"/>
+  
+  <!-- Step 3: Roll -->
+  <circle cx="370" cy="180" r="30" fill="#e0e0e0" stroke="#333" stroke-width="1"/>
+  <text x="370" y="185" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">ROLL</text>
+  <path d="M350,180 Q370,160 390,180 Q370,200 350,180" stroke="#f44336" stroke-width="2" fill="none"/>
+  <polygon points="350,180 360,175 360,185" fill="#f44336"/>
+  
+  <!-- Person Rolling -->
+  <ellipse cx="370" cy="240" rx="25" ry="15" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  <ellipse cx="370" cy="240" rx="35" ry="10" fill="#4caf50" stroke="#333" stroke-width="1"/>
+  
+  <!-- Arrows Connecting Steps -->
+  <path d="M330,80 Q350,100 370,80" stroke="#333" stroke-width="1" fill="none" stroke-dasharray="5,3"/>
+  <polygon points="370,80 360,85 365,75" fill="#333"/>
+  
+  <path d="M260,180 Q280,180 300,180" stroke="#333" stroke-width="1" fill="none" stroke-dasharray="5,3"/>
+  <polygon points="300,180 290,175 290,185" fill="#333"/>
+  
+  <path d="M330,180 Q350,180 370,180" stroke="#333" stroke-width="1" fill="none" stroke-dasharray="5,3"/>
+  <polygon points="370,180 360,175 360,185" fill="#333"/>
+  
+  <!-- Title -->
+  <text x="200" y="30" font-family="Arial" font-size="20" fill="#333" text-anchor="middle" font-weight="bold">Clothes on Fire - Stop, Drop, and Roll</text>
+</svg>

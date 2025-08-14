@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f5f5f5" rx="10" ry="10"/>
+  
+  <!-- Unconscious Person -->
+  <!-- Head -->
+  <circle cx="150" cy="100" r="25" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  
+  <!-- Face Features -->
+  <path d="M140,95 L145,95" stroke="#333" stroke-width="1"/> <!-- Left eye closed -->
+  <path d="M155,95 L160,95" stroke="#333" stroke-width="1"/> <!-- Right eye closed -->
+  <path d="M145,110 Q150,105 155,110" stroke="#333" stroke-width="1" fill="none"/> <!-- Mouth -->
+  
+  <!-- Body -->
+  <rect x="125" y="125" width="50" height="80" fill="#4caf50" stroke="#333" stroke-width="1" rx="5" ry="5" transform="rotate(10, 150, 165)"/>
+  
+  <!-- Arms -->
+  <path d="M125,145 Q105,155 95,145" stroke="#333" stroke-width="2" fill="none" transform="rotate(10, 150, 165)"/> <!-- Left arm -->
+  <path d="M175,145 Q195,135 205,145" stroke="#333" stroke-width="2" fill="none" transform="rotate(10, 150, 165)"/> <!-- Right arm -->
+  
+  <!-- Legs -->
+  <path d="M135,205 Q125,235 115,255" stroke="#333" stroke-width="3" fill="none" transform="rotate(10, 150, 165)"/> <!-- Left leg -->
+  <path d="M165,205 Q175,235 185,255" stroke="#333" stroke-width="3" fill="none" transform="rotate(10, 150, 165)"/> <!-- Right leg -->
+  
+  <!-- Recovery Position Demonstration -->
+  <!-- Person in Recovery Position -->
+  <circle cx="300" cy="180" r="20" fill="#ffcc80" stroke="#333" stroke-width="1"/> <!-- Head -->
+  
+  <!-- Face Features -->
+  <path d="M295,175 L300,175" stroke="#333" stroke-width="1"/> <!-- Left eye closed -->
+  <path d="M305,175 L310,175" stroke="#333" stroke-width="1"/> <!-- Right eye closed -->
+  <path d="M300,185 Q305,183 310,185" stroke="#333" stroke-width="1" fill="none"/> <!-- Mouth -->
+  
+  <!-- Body in Recovery Position -->
+  <path d="M280,180 Q290,200 320,200 Q350,200 360,180" fill="#4caf50" stroke="#333" stroke-width="1"/> <!-- Torso -->
+  
+  <!-- Arms in Recovery Position -->
+  <path d="M320,190 Q330,170 340,160" stroke="#333" stroke-width="2" fill="none"/> <!-- Upper arm -->
+  <path d="M320,190 Q310,210 300,220" stroke="#333" stroke-width="2" fill="none"/> <!-- Lower arm -->
+  
+  <!-- Legs in Recovery Position -->
+  <path d="M360,180 Q370,190 380,210" stroke="#333" stroke-width="3" fill="none"/> <!-- Straight leg -->
+  <path d="M360,180 Q350,190 340,210" stroke="#333" stroke-width="3" fill="none"/> <!-- Bent leg -->
+  
+  <!-- Recovery Position Indicators -->
+  <path d="M300,160 Q320,150 340,160" stroke="#f44336" stroke-width="1" fill="none" stroke-dasharray="3,3"/> <!-- Head tilt -->
+  <path d="M320,200 Q330,210 340,200" stroke="#f44336" stroke-width="1" fill="none" stroke-dasharray="3,3"/> <!-- Stable position -->
+  
+  <!-- Instructions -->
+  <rect x="50" y="220" width="300" height="60" fill="#e3f2fd" stroke="#1976d2" stroke-width="2" rx="5" ry="5"/>
+  <text x="200" y="240" font-family="Arial" font-size="14" fill="#333" text-anchor="middle" font-weight="bold">Recovery Position</text>
+  <text x="200" y="260" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Place unconscious breathing person on their side</text>
+  <text x="200" y="275" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">to keep airway open and prevent choking</text>
+  
+  <!-- Steps to Recovery Position -->
+  <rect x="50" y="140" width="80" height="25" fill="#e0e0e0" stroke="#333" stroke-width="1" rx="5" ry="5"/>
+  <text x="90" y="157" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Step 1: Check</text>
+  
+  <rect x="50" y="170" width="80" height="25" fill="#e0e0e0" stroke="#333" stroke-width="1" rx="5" ry="5"/>
+  <text x="90" y="187" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Step 2: Position</text>
+  
+  <!-- ABC Reminder -->
+  <rect x="250" y="100" width="100" height="60" fill="#fff9c4" stroke="#fbc02d" stroke-width="2" rx="5" ry="5"/>
+  <text x="300" y="120" font-family="Arial" font-size="14" fill="#333" text-anchor="middle" font-weight="bold">Check ABC</text>
+  <text x="300" y="140" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">A - Airway</text>
+  <text x="300" y="155" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">B - Breathing</text>
+  <text x="300" y="170" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">C - Circulation</text>
+  
+  <!-- Title -->
+  <rect x="50" y="30" width="300" height="30" fill="#f44336" stroke="#c62828" stroke-width="2" rx="5" ry="5"/>
+  <text x="200" y="50" font-family="Arial" font-size="16" fill="white" text-anchor="middle" font-weight="bold">Unconscious Person - Recovery Position</text>
+  
+  <!-- Arrows -->
+  <path d="M200,100 Q230,120 250,110" stroke="#333" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M200,180 Q230,190 250,180" stroke="#333" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Arrow Marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+  </defs>
+</svg>

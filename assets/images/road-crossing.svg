@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Background with road and sidewalk -->
+  <rect x="0" y="0" width="800" height="600" fill="#e6f7ff" />
+  <rect x="0" y="250" width="800" height="150" fill="#555555" /> <!-- Road -->
+  <rect x="0" y="200" width="800" height="50" fill="#cccccc" /> <!-- Sidewalk top -->
+  <rect x="0" y="400" width="800" height="50" fill="#cccccc" /> <!-- Sidewalk bottom -->
+  
+  <!-- Crosswalk stripes -->
+  <rect x="300" y="250" width="30" height="150" fill="white" />
+  <rect x="350" y="250" width="30" height="150" fill="white" />
+  <rect x="400" y="250" width="30" height="150" fill="white" />
+  <rect x="450" y="250" width="30" height="150" fill="white" />
+  <rect x="500" y="250" width="30" height="150" fill="white" />
+  
+  <!-- Traffic light -->
+  <rect x="250" y="100" width="20" height="100" fill="#333333" /> <!-- Pole -->
+  <rect x="240" y="80" width="40" height="80" fill="#333333" rx="5" ry="5" /> <!-- Light housing -->
+  <circle cx="260" cy="100" r="10" fill="#ff0000" /> <!-- Red light -->
+  <circle cx="260" cy="125" r="10" fill="#ffff00" /> <!-- Yellow light -->
+  <circle cx="260" cy="150" r="10" fill="#00cc00" /> <!-- Green light -->
+  
+  <!-- Crossing guard -->
+  <!-- Body -->
+  <rect x="200" y="300" width="40" height="80" fill="#ff9900" /> <!-- Orange vest -->
+  <circle cx="220" cy="280" r="20" fill="#f5d0a9" /> <!-- Head -->
+  <rect x="215" y="270" width="10" height="5" fill="#000000" /> <!-- Eyes -->
+  <path d="M215 285 Q220 290 225 285" stroke="#000000" fill="transparent" stroke-width="2" /> <!-- Smile -->
+  <rect x="200" y="380" width="15" height="40" fill="#000066" /> <!-- Left leg -->
+  <rect x="225" y="380" width="15" height="40" fill="#000066" /> <!-- Right leg -->
+  <rect x="180" y="310" width="20" height="60" fill="#f5d0a9" /> <!-- Left arm -->
+  <rect x="240" y="310" width="20" height="60" fill="#f5d0a9" /> <!-- Right arm -->
+  <circle cx="180" cy="310" r="8" fill="#f5d0a9" /> <!-- Left hand -->
+  <circle cx="260" cy="310" r="8" fill="#f5d0a9" /> <!-- Right hand -->
+  
+  <!-- Stop sign in guard's hand -->
+  <polygon points="180,310 160,290 160,260 180,240 210,240 230,260 230,290 210,310" fill="#ff0000" />
+  <text x="175" y="280" font-family="Arial" font-size="20" fill="white" text-anchor="middle">STOP</text>
+  
+  <!-- Child crossing -->
+  <!-- Body -->
+  <circle cx="400" cy="350" r="15" fill="#f5d0a9" /> <!-- Head -->
+  <rect x="395" y="345" width="4" height="2" fill="#000000" /> <!-- Eyes -->
+  <rect x="401" y="345" width="4" height="2" fill="#000000" /> <!-- Eyes -->
+  <path d="M397 350 Q400 353 403 350" stroke="#000000" fill="transparent" stroke-width="1" /> <!-- Smile -->
+  <rect x="390" y="365" width="20" height="30" fill="#3399ff" /> <!-- Shirt -->
+  <rect x="395" y="395" width="5" height="25" fill="#000066" /> <!-- Left leg -->
+  <rect x="400" y="395" width="5" height="25" fill="#000066" /> <!-- Right leg -->
+  <rect x="385" y="365" width="5" height="20" fill="#f5d0a9" /> <!-- Left arm -->
+  <rect x="410" y="365" width="5" height="20" fill="#f5d0a9" /> <!-- Right arm -->
+  
+  <!-- Backpack -->
+  <rect x="385" y="365" width="10" height="15" fill="#ff3333" rx="2" ry="2" />
+  
+  <!-- School building -->
+  <rect x="600" y="100" width="150" height="100" fill="#cc9966" />
+  <rect x="650" y="150" width="50" height="50" fill="#6699cc" /> <!-- Door -->
+  <rect x="620" y="120" width="20" height="20" fill="#6699cc" /> <!-- Window -->
+  <rect x="660" y="120" width="20" height="20" fill="#6699cc" /> <!-- Window -->
+  <rect x="700" y="120" width="20" height="20" fill="#6699cc" /> <!-- Window -->
+  <text x="675" y="90" font-family="Arial" font-size="16" fill="#000000" text-anchor="middle">SCHOOL</text>
+  
+  <!-- Cars waiting -->
+  <!-- Car 1 -->
+  <rect x="100" y="280" width="80" height="30" fill="#cc0000" rx="5" ry="5" />
+  <rect x="110" y="270" width="60" height="20" fill="#cc0000" rx="5" ry="5" />
+  <circle cx="120" cy="310" r="8" fill="#333333" /> <!-- Wheel -->
+  <circle cx="160" cy="310" r="8" fill="#333333" /> <!-- Wheel -->
+  <rect x="130" y="280" width="20" height="10" fill="#ccccff" /> <!-- Windshield -->
+  
+  <!-- Car 2 -->
+  <rect x="550" y="340" width="80" height="30" fill="#0066cc" rx="5" ry="5" />
+  <rect x="560" y="330" width="60" height="20" fill="#0066cc" rx="5" ry="5" />
+  <circle cx="570" cy="370" r="8" fill="#333333" /> <!-- Wheel -->
+  <circle cx="610" cy="370" r="8" fill="#333333" /> <!-- Wheel -->
+  <rect x="580" y="340" width="20" height="10" fill="#ccccff" /> <!-- Windshield -->
+  
+  <!-- Title in English -->
+  <text x="400" y="50" font-family="Arial" font-size="24" font-weight="bold" fill="#000066" text-anchor="middle">Road Crossing Safety</text>
+  
+  <!-- Title in Arabic -->
+  <text x="400" y="80" font-family="Arial" font-size="24" font-weight="bold" fill="#000066" text-anchor="middle">سلامة عبور الطريق</text>
+  
+  <!-- Safety tip in English -->
+  <rect x="50" y="450" width="700" height="60" fill="#ffffcc" rx="10" ry="10" />
+  <text x="400" y="475" font-family="Arial" font-size="16" font-weight="bold" fill="#000066" text-anchor="middle">Always look both ways before crossing the street</text>
+  <text x="400" y="495" font-family="Arial" font-size="16" font-weight="bold" fill="#000066" text-anchor="middle">Use crosswalks and follow crossing guard instructions</text>
+  
+  <!-- Safety tip in Arabic -->
+  <rect x="50" y="520" width="700" height="60" fill="#ffffcc" rx="10" ry="10" />
+  <text x="400" y="545" font-family="Arial" font-size="16" font-weight="bold" fill="#000066" text-anchor="middle">انظر دائمًا في كلا الاتجاهين قبل عبور الشارع</text>
+  <text x="400" y="565" font-family="Arial" font-size="16" font-weight="bold" fill="#000066" text-anchor="middle">استخدم ممرات المشاة واتبع تعليمات حارس العبور</text>
+  
+  <!-- Direction arrows -->
+  <path d="M350 230 L380 230 L365 210 Z" fill="#000066" /> <!-- Look left arrow -->
+  <path d="M450 230 L420 230 L435 210 Z" fill="#000066" /> <!-- Look right arrow -->
+  
+  <!-- Look both ways icons -->
+  <circle cx="350" cy="230" r="5" fill="#000066" /> <!-- Eye left -->
+  <circle cx="450" cy="230" r="5" fill="#000066" /> <!-- Eye right -->
+</svg>

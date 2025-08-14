@@ -1,0 +1,179 @@
+<svg width="500" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="500" height="400" fill="#f0f8ff"/>
+  
+  <!-- Title -->
+  <text x="250" y="40" font-family="Arial" font-size="24" text-anchor="middle" fill="#2c3e50" font-weight="bold">Chemical Labels</text>
+  <text x="250" y="70" font-family="Arial" font-size="24" text-anchor="middle" fill="#2c3e50" font-weight="bold" direction="rtl">ملصقات المواد الكيميائية</text>
+  
+  <!-- Lab Bench -->
+  <rect x="50" y="200" width="400" height="20" fill="#d0d3d4" stroke="#95a5a6" stroke-width="2"/>
+  <rect x="70" y="220" width="15" height="80" fill="#95a5a6"/>
+  <rect x="415" y="220" width="15" height="80" fill="#95a5a6"/>
+  
+  <!-- Chemical Bottles -->
+  <!-- Bottle with Clear Label -->
+  <g transform="translate(150, 170)">
+    <path d="M-20,-40 L-25,0 L25,0 L20,-40 Z" fill="#ecf0f1" opacity="0.9" stroke="#bdc3c7" stroke-width="2"/>
+    <path d="M-20,-40 L-25,-50 L25,-50 L20,-40 Z" fill="#bdc3c7" stroke="#95a5a6" stroke-width="1"/>
+    <path d="M-15,-20 L15,-20" stroke="#bdc3c7" stroke-width="1"/>
+    <path d="M-15,-20 L-18,-10 L18,-10 L15,-20 Z" fill="#3498db" opacity="0.7"/>
+    <path d="M-18,-10 L-25,0 L25,0 L18,-10 Z" fill="#3498db" opacity="0.9"/>
+    
+    <!-- Clear Label -->
+    <rect x="-18" y="-35" width="36" height="20" fill="white" stroke="#2c3e50" stroke-width="1"/>
+    <text x="0" y="-25" font-family="Arial" font-size="8" text-anchor="middle" fill="#2c3e50">SODIUM</text>
+    <text x="0" y="-17" font-family="Arial" font-size="8" text-anchor="middle" fill="#2c3e50">CHLORIDE</text>
+    
+    <!-- Hazard Symbol -->
+    <g transform="translate(0, -45) scale(0.3)">
+      <rect x="-15" y="-15" width="30" height="30" fill="#3498db" stroke="#2c3e50" stroke-width="1"/>
+      <text x="0" y="5" font-family="Arial" font-size="20" text-anchor="middle" fill="white" font-weight="bold">i</text>
+    </g>
+  </g>
+  
+  <!-- Bottle with Worn Label -->
+  <g transform="translate(250, 170)">
+    <path d="M-20,-40 L-25,0 L25,0 L20,-40 Z" fill="#ecf0f1" opacity="0.9" stroke="#bdc3c7" stroke-width="2"/>
+    <path d="M-20,-40 L-25,-50 L25,-50 L20,-40 Z" fill="#bdc3c7" stroke="#95a5a6" stroke-width="1"/>
+    <path d="M-15,-20 L15,-20" stroke="#bdc3c7" stroke-width="1"/>
+    <path d="M-15,-20 L-18,-10 L18,-10 L15,-20 Z" fill="#9b59b6" opacity="0.7"/>
+    <path d="M-18,-10 L-25,0 L25,0 L18,-10 Z" fill="#9b59b6" opacity="0.9"/>
+    
+    <!-- Worn Label -->
+    <rect x="-18" y="-35" width="36" height="20" fill="#f5f5f5" stroke="#bdc3c7" stroke-width="1" opacity="0.7"/>
+    <text x="0" y="-25" font-family="Arial" font-size="8" text-anchor="middle" fill="#95a5a6" opacity="0.5">POT...</text>
+    <text x="0" y="-17" font-family="Arial" font-size="8" text-anchor="middle" fill="#95a5a6" opacity="0.5">...UM</text>
+    
+    <!-- Question Mark Overlay -->
+    <text x="0" y="-20" font-family="Arial" font-size="20" text-anchor="middle" fill="#e74c3c" font-weight="bold">?</text>
+    
+    <!-- Hazard Symbol (Faded) -->
+    <g transform="translate(0, -45) scale(0.3)">
+      <rect x="-15" y="-15" width="30" height="30" fill="#e74c3c" stroke="#c0392b" stroke-width="1" opacity="0.5"/>
+      <path d="M-5,-5 L5,5 M-5,5 L5,-5" stroke="white" stroke-width="3" opacity="0.5"/>
+    </g>
+  </g>
+  
+  <!-- Bottle with No Label -->
+  <g transform="translate(350, 170)">
+    <path d="M-20,-40 L-25,0 L25,0 L20,-40 Z" fill="#ecf0f1" opacity="0.9" stroke="#bdc3c7" stroke-width="2"/>
+    <path d="M-20,-40 L-25,-50 L25,-50 L20,-40 Z" fill="#bdc3c7" stroke="#95a5a6" stroke-width="1"/>
+    <path d="M-15,-20 L15,-20" stroke="#bdc3c7" stroke-width="1"/>
+    <path d="M-15,-20 L-18,-10 L18,-10 L15,-20 Z" fill="#f1c40f" opacity="0.7"/>
+    <path d="M-18,-10 L-25,0 L25,0 L18,-10 Z" fill="#f1c40f" opacity="0.9"/>
+    
+    <!-- Missing Label Area -->
+    <rect x="-18" y="-35" width="36" height="20" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="1" stroke-dasharray="2,1"/>
+    <text x="0" y="-25" font-family="Arial" font-size="10" text-anchor="middle" fill="#e74c3c">NO</text>
+    <text x="0" y="-15" font-family="Arial" font-size="10" text-anchor="middle" fill="#e74c3c">LABEL</text>
+    
+    <!-- Prohibition Symbol -->
+    <g transform="translate(0, -25)">
+      <circle cx="0" cy="0" r="15" fill="none" stroke="#e74c3c" stroke-width="2"/>
+      <line x1="-10" y1="-10" x2="10" y2="10" stroke="#e74c3c" stroke-width="2"/>
+    </g>
+  </g>
+  
+  <!-- Student -->
+  <g transform="translate(250, 120)">
+    <!-- Head -->
+    <circle cx="0" cy="0" r="20" fill="#ffeece"/>
+    
+    <!-- Hair -->
+    <path d="M-20,0 C-20,-15 -10,-20 0,-20 C10,-20 20,-15 20,0" fill="#2c3e50"/>
+    
+    <!-- Face -->
+    <circle cx="-7" cy="-5" r="2" fill="#2c3e50"/>
+    <circle cx="7" cy="-5" r="2" fill="#2c3e50"/>
+    <path d="M-7,8 C-3,3 3,3 7,8" fill="none" stroke="#2c3e50" stroke-width="1"/>
+    
+    <!-- Body -->
+    <path d="M0,20 L0,70" stroke="#2c3e50" stroke-width="3"/>
+    <path d="M0,30 L-20,50" stroke="#2c3e50" stroke-width="3"/>
+    <path d="M0,30 L20,50" stroke="#2c3e50" stroke-width="3"/>
+    
+    <!-- Lab Coat -->
+    <path d="M-5,20 L-15,70 L15,70 L5,20 Z" fill="#ecf0f1" opacity="0.8" stroke="#bdc3c7" stroke-width="1"/>
+    
+    <!-- Confused Expression -->
+    <text x="25" y="-5" font-family="Arial" font-size="20" fill="#2c3e50">?</text>
+  </g>
+  
+  <!-- Teacher -->
+  <g transform="translate(400, 120)">
+    <!-- Head -->
+    <circle cx="0" cy="0" r="20" fill="#ffeece"/>
+    
+    <!-- Hair -->
+    <path d="M-20,-5 C-20,-15 -10,-25 10,-25 C20,-25 20,-15 20,-5" fill="#7f4f24"/>
+    
+    <!-- Face -->
+    <circle cx="-7" cy="-5" r="2" fill="#2c3e50"/>
+    <circle cx="7" cy="-5" r="2" fill="#2c3e50"/>
+    <path d="M-5,5 C-3,8 3,8 5,5" fill="none" stroke="#2c3e50" stroke-width="1"/>
+    
+    <!-- Body -->
+    <path d="M0,20 L0,70" stroke="#2c3e50" stroke-width="3"/>
+    <path d="M0,30 L-20,50" stroke="#2c3e50" stroke-width="3"/>
+    <path d="M0,30 L20,50" stroke="#2c3e50" stroke-width="3"/>
+    
+    <!-- Lab Coat -->
+    <path d="M-5,20 L-15,70 L15,70 L5,20 Z" fill="#ecf0f1" opacity="0.8" stroke="#bdc3c7" stroke-width="1"/>
+    
+    <!-- Glasses -->
+    <path d="M-15,-5 L-5,-5 M5,-5 L15,-5" stroke="#2c3e50" stroke-width="1"/>
+    <circle cx="-10" cy="-5" r="5" fill="none" stroke="#2c3e50" stroke-width="1"/>
+    <circle cx="10" cy="-5" r="5" fill="none" stroke="#2c3e50" stroke-width="1"/>
+  </g>
+  
+  <!-- Speech Bubble from Teacher -->
+  <g transform="translate(350, 70)">
+    <path d="M0,0 C-30,0 -50,-10 -50,-30 C-50,-50 -30,-60 0,-60 C30,-60 50,-50 50,-30 C50,-10 30,0 0,0 Z" fill="white" stroke="#2c3e50" stroke-width="1"/>
+    <path d="M0,0 L10,10 L20,0" fill="white" stroke="#2c3e50" stroke-width="1"/>
+    <text x="0" y="-40" font-family="Arial" font-size="10" text-anchor="middle" fill="#2c3e50">Always check for</text>
+    <text x="0" y="-25" font-family="Arial" font-size="10" text-anchor="middle" fill="#2c3e50">proper labels before</text>
+    <text x="0" y="-10" font-family="Arial" font-size="10" text-anchor="middle" fill="#2c3e50">using chemicals!</text>
+  </g>
+  
+  <!-- GHS Hazard Symbols -->
+  <g transform="translate(100, 100)">
+    <!-- Toxic -->
+    <g transform="translate(0, 0) scale(0.4)">
+      <rect x="-25" y="-25" width="50" height="50" fill="white" stroke="#e74c3c" stroke-width="2"/>
+      <path d="M0,-15 L15,15 L-15,15 Z" fill="#e74c3c"/>
+      <circle cx="0" cy="0" r="5" fill="white"/>
+    </g>
+    
+    <!-- Corrosive -->
+    <g transform="translate(0, 40) scale(0.4)">
+      <rect x="-25" y="-25" width="50" height="50" fill="white" stroke="#e74c3c" stroke-width="2"/>
+      <path d="M-10,-15 L10,-15 L15,0 L-5,0 L0,15 L-15,15 Z" fill="#e74c3c"/>
+    </g>
+    
+    <!-- Flammable -->
+    <g transform="translate(0, 80) scale(0.4)">
+      <rect x="-25" y="-25" width="50" height="50" fill="white" stroke="#e74c3c" stroke-width="2"/>
+      <path d="M0,-15 C5,-10 10,-15 5,-5 C15,0 10,10 0,15 C-10,10 -15,0 -5,-5 C-10,-15 -5,-10 0,-15 Z" fill="#e74c3c"/>
+    </g>
+  </g>
+  
+  <!-- Proper Labeling Example -->
+  <g transform="translate(100, 250)">
+    <rect x="-40" y="-30" width="80" height="60" fill="white" stroke="#27ae60" stroke-width="2"/>
+    <text x="0" y="-15" font-family="Arial" font-size="10" text-anchor="middle" fill="#2c3e50" font-weight="bold">PROPER LABEL</text>
+    <line x1="-30" y1="-5" x2="30" y2="-5" stroke="#2c3e50" stroke-width="1"/>
+    <text x="-30" y="5" font-family="Arial" font-size="8" text-anchor="start" fill="#2c3e50">Name:</text>
+    <text x="-30" y="15" font-family="Arial" font-size="8" text-anchor="start" fill="#2c3e50">Formula:</text>
+    <text x="-30" y="25" font-family="Arial" font-size="8" text-anchor="start" fill="#2c3e50">Hazards:</text>
+    <text x="5" y="5" font-family="Arial" font-size="8" text-anchor="start" fill="#2c3e50">Sodium Chloride</text>
+    <text x="5" y="15" font-family="Arial" font-size="8" text-anchor="start" fill="#2c3e50">NaCl</text>
+    <text x="5" y="25" font-family="Arial" font-size="8" text-anchor="start" fill="#2c3e50">Eye irritant</text>
+  </g>
+  
+  <!-- Safety Information -->
+  <g transform="translate(250, 350)">
+    <text x="0" y="0" font-family="Arial" font-size="16" text-anchor="middle" fill="#e74c3c" font-weight="bold">Never use chemicals with missing or unclear labels!</text>
+    <text x="0" y="25" font-family="Arial" font-size="16" text-anchor="middle" fill="#e74c3c" font-weight="bold" direction="rtl">لا تستخدم أبدًا مواد كيميائية ذات ملصقات مفقودة أو غير واضحة!</text>
+  </g>
+</svg>

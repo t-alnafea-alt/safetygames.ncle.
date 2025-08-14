@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f5f5f5" rx="10" ry="10"/>
+  
+  <!-- Kitchen Counter -->
+  <rect x="50" y="150" width="300" height="100" fill="#d9d9d9" stroke="#333" stroke-width="2"/>
+  
+  <!-- Stove -->
+  <rect x="100" y="120" width="200" height="30" fill="#a0a0a0" stroke="#333" stroke-width="2"/>
+  
+  <!-- Stove Burners -->
+  <circle cx="150" cy="135" r="15" fill="#333" stroke="#000" stroke-width="1"/>
+  <circle cx="250" cy="135" r="15" fill="#333" stroke="#000" stroke-width="1"/>
+  
+  <!-- Pan with Fire -->
+  <ellipse cx="250" cy="125" rx="25" ry="10" fill="#666" stroke="#333" stroke-width="2"/>
+  <ellipse cx="250" cy="120" rx="20" ry="5" fill="#333" stroke="#000" stroke-width="1"/>
+  
+  <!-- Fire -->
+  <path d="M230,115 Q240,90 250,105 Q260,85 270,115" fill="#f44336" stroke="#ff7043" stroke-width="1"/>
+  <path d="M235,110 Q245,95 250,100 Q255,90 265,110" fill="#ff9800" stroke="#ffab40" stroke-width="1"/>
+  <path d="M240,105 Q250,95 260,105" fill="#ffeb3b" stroke="#fff176" stroke-width="1"/>
+  
+  <!-- Kitchen Cabinets -->
+  <rect x="50" y="50" width="300" height="70" fill="#8d6e63" stroke="#5d4037" stroke-width="2"/>
+  <rect x="70" y="60" width="80" height="50" fill="#a1887f" stroke="#5d4037" stroke-width="1"/>
+  <rect x="160" y="60" width="80" height="50" fill="#a1887f" stroke="#5d4037" stroke-width="1"/>
+  <rect x="250" y="60" width="80" height="50" fill="#a1887f" stroke="#5d4037" stroke-width="1"/>
+  
+  <!-- Cabinet Handles -->
+  <rect x="140" y="80" width="5" height="10" fill="#e0e0e0" rx="2" ry="2"/>
+  <rect x="230" y="80" width="5" height="10" fill="#e0e0e0" rx="2" ry="2"/>
+  <rect x="320" y="80" width="5" height="10" fill="#e0e0e0" rx="2" ry="2"/>
+  
+  <!-- Person -->
+  <circle cx="100" cy="200" r="20" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  <rect x="90" y="220" width="20" height="40" fill="#4caf50" stroke="#333" stroke-width="1"/>
+  <line x1="90" y1="230" x2="70" y2="250" stroke="#333" stroke-width="2"/>
+  <line x1="110" y1="230" x2="130" y2="250" stroke="#333" stroke-width="2"/>
+  <line x1="90" y1="260" x2="85" y2="280" stroke="#333" stroke-width="2"/>
+  <line x1="110" y1="260" x2="115" y2="280" stroke="#333" stroke-width="2"/>
+  
+  <!-- Expressions of Concern -->
+  <circle cx="95" cy="195" r="3" fill="#333"/>
+  <circle cx="105" cy="195" r="3" fill="#333"/>
+  <path d="M95,205 Q100,210 105,205" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <!-- Fire Blanket on Wall -->
+  <rect x="350" y="180" width="30" height="40" fill="#f44336" stroke="#333" stroke-width="1" rx="2" ry="2"/>
+  <text x="365" y="205" font-family="Arial" font-size="8" fill="white" text-anchor="middle">FIRE</text>
+  <text x="365" y="215" font-family="Arial" font-size="8" fill="white" text-anchor="middle">BLANKET</text>
+  
+  <!-- Title -->
+  <text x="200" y="30" font-family="Arial" font-size="20" fill="#333" text-anchor="middle" font-weight="bold">Kitchen Fire</text>
+</svg>

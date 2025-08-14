@@ -1,0 +1,82 @@
+<svg width="500" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="500" height="400" fill="#f0f8ff"/>
+  
+  <!-- Title -->
+  <text x="250" y="30" font-family="Arial" font-size="24" text-anchor="middle" fill="#2c3e50" font-weight="bold">School Bus Safety</text>
+  <text x="250" y="60" font-family="Arial" font-size="24" text-anchor="middle" fill="#2c3e50" font-weight="bold" direction="rtl">سلامة حافلة المدرسة</text>
+  
+  <!-- Road -->
+  <rect x="0" y="300" width="500" height="60" fill="#7f8c8d"/>
+  <line x1="20" y1="330" x2="80" y2="330" stroke="white" stroke-width="4" stroke-dasharray="10,10"/>
+  <line x1="120" y1="330" x2="180" y2="330" stroke="white" stroke-width="4" stroke-dasharray="10,10"/>
+  <line x1="220" y1="330" x2="280" y2="330" stroke="white" stroke-width="4" stroke-dasharray="10,10"/>
+  <line x1="320" y1="330" x2="380" y2="330" stroke="white" stroke-width="4" stroke-dasharray="10,10"/>
+  <line x1="420" y1="330" x2="480" y2="330" stroke="white" stroke-width="4" stroke-dasharray="10,10"/>
+  
+  <!-- Sidewalk -->
+  <rect x="0" y="280" width="500" height="20" fill="#bdc3c7"/>
+  
+  <!-- School Building -->
+  <rect x="30" y="100" width="120" height="180" fill="#e74c3c"/>
+  <rect x="50" y="130" width="30" height="40" fill="#f1c40f"/>
+  <rect x="100" y="130" width="30" height="40" fill="#f1c40f"/>
+  <rect x="50" y="190" width="30" height="40" fill="#f1c40f"/>
+  <rect x="100" y="190" width="30" height="40" fill="#f1c40f"/>
+  <rect x="70" y="230" width="40" height="50" fill="#34495e"/>
+  <text x="90" y="90" font-family="Arial" font-size="16" text-anchor="middle" fill="#2c3e50" font-weight="bold">SCHOOL</text>
+  <text x="90" y="110" font-family="Arial" font-size="16" text-anchor="middle" fill="#2c3e50" font-weight="bold" direction="rtl">مدرسة</text>
+  
+  <!-- School Bus -->
+  <g transform="translate(300, 260)">
+    <!-- Bus Body -->
+    <rect x="-80" y="-60" width="160" height="60" rx="10" fill="#f1c40f" stroke="#f39c12" stroke-width="2"/>
+    <!-- Windows -->
+    <rect x="-70" y="-50" width="20" height="15" fill="#3498db" stroke="#2980b9" stroke-width="1"/>
+    <rect x="-40" y="-50" width="20" height="15" fill="#3498db" stroke="#2980b9" stroke-width="1"/>
+    <rect x="-10" y="-50" width="20" height="15" fill="#3498db" stroke="#2980b9" stroke-width="1"/>
+    <rect x="20" y="-50" width="20" height="15" fill="#3498db" stroke="#2980b9" stroke-width="1"/>
+    <rect x="50" y="-50" width="20" height="15" fill="#3498db" stroke="#2980b9" stroke-width="1"/>
+    <!-- Door -->
+    <rect x="-60" y="-30" width="20" height="30" fill="#34495e" stroke="#2c3e50" stroke-width="1"/>
+    <!-- Wheels -->
+    <circle cx="-50" cy="10" r="10" fill="#34495e" stroke="#2c3e50" stroke-width="2"/>
+    <circle cx="50" cy="10" r="10" fill="#34495e" stroke="#2c3e50" stroke-width="2"/>
+    <!-- Stop Sign (folded) -->
+    <rect x="80" y="-40" width="5" height="30" fill="#c0392b"/>
+    <rect x="80" y="-40" width="15" height="5" fill="#c0392b"/>
+    <!-- School Bus Text -->
+    <text x="0" y="-70" font-family="Arial" font-size="12" text-anchor="middle" fill="#2c3e50" font-weight="bold">SCHOOL BUS</text>
+  </g>
+  
+  <!-- Children waiting for bus -->
+  <g transform="translate(200, 260)">
+    <!-- Child 1 -->
+    <circle cx="0" cy="-30" r="10" fill="#3498db"/>
+    <rect x="-5" y="-20" width="10" height="20" fill="#3498db"/>
+    <line x1="-5" y1="-10" x2="-10" y2="0" stroke="#3498db" stroke-width="3"/>
+    <line x1="5" y1="-10" x2="10" y2="0" stroke="#3498db" stroke-width="3"/>
+    <!-- Child 2 -->
+    <circle cx="-30" cy="-25" r="8" fill="#e74c3c"/>
+    <rect x="-34" y="-17" width="8" height="17" fill="#e74c3c"/>
+    <line x1="-34" y1="-8" x2="-38" y2="0" stroke="#e74c3c" stroke-width="2"/>
+    <line x1="-26" y1="-8" x2="-22" y2="0" stroke="#e74c3c" stroke-width="2"/>
+    <!-- Child 3 -->
+    <circle cx="-15" cy="-28" r="9" fill="#2ecc71"/>
+    <rect x="-19" y="-19" width="8" height="19" fill="#2ecc71"/>
+    <line x1="-19" y1="-10" x2="-24" y2="0" stroke="#2ecc71" stroke-width="2"/>
+    <line x1="-11" y1="-10" x2="-6" y2="0" stroke="#2ecc71" stroke-width="2"/>
+  </g>
+  
+  <!-- Safety Instructions -->
+  <g transform="translate(250, 370)">
+    <text x="0" y="0" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50">Wait at a safe distance from the road</text>
+    <text x="0" y="20" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50" direction="rtl">انتظر على مسافة آمنة من الطريق</text>
+  </g>
+  
+  <!-- Safety Zone Indicator -->
+  <line x1="200" y1="280" x2="200" y2="260" stroke="#27ae60" stroke-width="2" stroke-dasharray="5,3"/>
+  <line x1="200" y1="260" x2="230" y2="260" stroke="#27ae60" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="215" y="250" font-family="Arial" font-size="12" text-anchor="middle" fill="#27ae60">Safe Zone</text>
+  <text x="215" y="240" font-family="Arial" font-size="12" text-anchor="middle" fill="#27ae60" direction="rtl">منطقة آمنة</text>
+</svg>

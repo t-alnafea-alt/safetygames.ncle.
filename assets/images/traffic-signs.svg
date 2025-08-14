@@ -1,0 +1,73 @@
+<svg width="500" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="500" height="400" fill="#f0f8ff"/>
+  
+  <!-- Title -->
+  <text x="250" y="40" font-family="Arial" font-size="24" text-anchor="middle" fill="#2c3e50" font-weight="bold">Traffic Signs</text>
+  <text x="250" y="70" font-family="Arial" font-size="24" text-anchor="middle" fill="#2c3e50" font-weight="bold" direction="rtl">لافتات المرور</text>
+  
+  <!-- Stop Sign -->
+  <g transform="translate(100, 150)">
+    <polygon points="0,-40 28,-28 40,0 28,28 0,40 -28,28 -40,0 -28,-40" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+    <text x="0" y="5" font-family="Arial" font-size="16" text-anchor="middle" fill="white" font-weight="bold">STOP</text>
+    <text x="0" y="60" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50">Stop completely</text>
+    <text x="0" y="80" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50" direction="rtl">توقف تمامًا</text>
+  </g>
+  
+  <!-- Yield Sign -->
+  <g transform="translate(250, 150)">
+    <polygon points="0,-40 40,40 -40,40" fill="#f1c40f" stroke="#f39c12" stroke-width="2"/>
+    <text x="0" y="20" font-family="Arial" font-size="16" text-anchor="middle" fill="#2c3e50" font-weight="bold">YIELD</text>
+    <text x="0" y="60" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50">Slow down, give way</text>
+    <text x="0" y="80" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50" direction="rtl">أبطئ، أفسح الطريق</text>
+  </g>
+  
+  <!-- School Zone Sign -->
+  <g transform="translate(400, 150)">
+    <polygon points="0,-40 40,0 0,40 -40,0" fill="#f1c40f" stroke="#f39c12" stroke-width="2"/>
+    <g transform="scale(0.6)">
+      <!-- School Children Symbol -->
+      <circle cx="0" cy="-20" r="15" fill="#2c3e50"/>
+      <rect x="-10" y="-5" width="20" height="30" fill="#2c3e50"/>
+      <line x1="-10" y1="0" x2="-20" y2="20" stroke="#2c3e50" stroke-width="5"/>
+      <line x1="10" y1="0" x2="20" y2="20" stroke="#2c3e50" stroke-width="5"/>
+      <circle cx="30" cy="-20" r="12" fill="#2c3e50"/>
+      <rect x="22" y="-8" width="16" height="25" fill="#2c3e50"/>
+      <line x1="22" y1="-3" x2="15" y2="12" stroke="#2c3e50" stroke-width="4"/>
+      <line x1="38" y1="-3" x2="45" y2="12" stroke="#2c3e50" stroke-width="4"/>
+    </g>
+    <text x="0" y="60" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50">School zone, slow down</text>
+    <text x="0" y="80" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50" direction="rtl">منطقة مدرسية، أبطئ</text>
+  </g>
+  
+  <!-- Pedestrian Crossing Sign -->
+  <g transform="translate(100, 280)">
+    <circle cx="0" cy="0" r="40" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+    <g transform="scale(0.6)">
+      <!-- Pedestrian Symbol -->
+      <circle cx="0" cy="-30" r="15" fill="white"/>
+      <rect x="-7" y="-15" width="14" height="30" fill="white"/>
+      <line x1="-7" y1="-5" x2="-20" y2="15" stroke="white" stroke-width="5"/>
+      <line x1="7" y1="-5" x2="20" y2="15" stroke="white" stroke-width="5"/>
+    </g>
+    <text x="0" y="60" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50">Pedestrian crossing</text>
+    <text x="0" y="80" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50" direction="rtl">معبر مشاة</text>
+  </g>
+  
+  <!-- No Entry Sign -->
+  <g transform="translate(250, 280)">
+    <circle cx="0" cy="0" r="40" fill="white" stroke="#e74c3c" stroke-width="2"/>
+    <rect x="-30" y="-5" width="60" height="10" fill="#e74c3c"/>
+    <text x="0" y="60" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50">Do not enter</text>
+    <text x="0" y="80" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50" direction="rtl">ممنوع الدخول</text>
+  </g>
+  
+  <!-- Speed Limit Sign -->
+  <g transform="translate(400, 280)">
+    <circle cx="0" cy="0" r="40" fill="white" stroke="#e74c3c" stroke-width="2"/>
+    <circle cx="0" cy="0" r="30" fill="white" stroke="#e74c3c" stroke-width="2"/>
+    <text x="0" y="10" font-family="Arial" font-size="30" text-anchor="middle" fill="#e74c3c" font-weight="bold">30</text>
+    <text x="0" y="60" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50">Speed limit</text>
+    <text x="0" y="80" font-family="Arial" font-size="14" text-anchor="middle" fill="#2c3e50" direction="rtl">حد السرعة</text>
+  </g>
+</svg>

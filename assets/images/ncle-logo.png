@@ -1,0 +1,20 @@
+<SVG version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="200" viewBox="0 0 300 200">
+  <!-- Blue Curve -->
+  <path d="M120 30 Q 140 80 160 170" stroke="#0066cc" stroke-width="15" fill="none" />
+  
+  <!-- Red Curve -->
+  <path d="M180 50 Q 160 100 140 170" stroke="#cc0033" stroke-width="15" fill="none" />
+  
+  <!-- Green Curve -->
+  <path d="M150 40 Q 170 90 190 170" stroke="#00aa99" stroke-width="15" fill="none" />
+  
+  <!-- Arabic Text -->
+  <text x="150" y="130" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#555555" direction="rtl" unicode-bidi="bidi-override">
+    الشركة الوطنية للتربية والتعليم
+  </text>
+  
+  <!-- English Text -->
+  <text x="150" y="150" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#555555">
+    NATIONAL COMPANY FOR LEARNING & EDUCATION
+  </text>
+</SVG>

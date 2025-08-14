@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f5f5f5" rx="10" ry="10"/>
+  
+  <!-- Classroom Wall -->
+  <rect x="50" y="50" width="300" height="200" fill="#e0e0e0" stroke="#333" stroke-width="2"/>
+  
+  <!-- Classroom Door -->
+  <rect x="280" y="100" width="60" height="150" fill="#8d6e63" stroke="#5d4037" stroke-width="2"/>
+  <circle cx="290" cy="175" r="5" fill="#ffd700" stroke="#333" stroke-width="1"/>
+  
+  <!-- Exit Sign -->
+  <rect x="290" y="110" width="40" height="20" fill="#4caf50" stroke="#333" stroke-width="1" rx="2" ry="2"/>
+  <text x="310" y="125" font-family="Arial" font-size="12" fill="white" text-anchor="middle">EXIT</text>
+  
+  <!-- Fire Alarm on Wall -->
+  <rect x="100" y="80" width="40" height="60" fill="#f44336" stroke="#333" stroke-width="2" rx="5" ry="5"/>
+  <circle cx="120" cy="100" r="15" fill="white" stroke="#333" stroke-width="1"/>
+  <text x="120" y="105" font-family="Arial" font-size="12" fill="#f44336" text-anchor="middle" font-weight="bold">PULL</text>
+  <rect x="110" y="120" width="20" height="10" fill="white" stroke="#333" stroke-width="1" rx="2" ry="2"/>
+  
+  <!-- Alarm Sound Waves -->
+  <path d="M150,90 Q160,80 170,90" stroke="#333" stroke-width="1" fill="none" stroke-dasharray="2,2"/>
+  <path d="M150,100 Q165,85 180,100" stroke="#333" stroke-width="1" fill="none" stroke-dasharray="2,2"/>
+  <path d="M150,110 Q170,90 190,110" stroke="#333" stroke-width="1" fill="none" stroke-dasharray="2,2"/>
+  
+  <!-- Teacher -->
+  <circle cx="200" cy="120" r="20" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  <rect x="190" y="140" width="20" height="40" fill="#2196f3" stroke="#333" stroke-width="1"/>
+  <line x1="190" y1="150" x2="170" y2="170" stroke="#333" stroke-width="2"/>
+  <line x1="210" y1="150" x2="230" y2="140" stroke="#333" stroke-width="2"/>
+  <line x1="190" y1="180" x2="185" y2="200" stroke="#333" stroke-width="2"/>
+  <line x1="210" y1="180" x2="215" y2="200" stroke="#333" stroke-width="2"/>
+  
+  <!-- Students in Line -->
+  <!-- Student 1 -->
+  <circle cx="230" cy="160" r="15" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  <rect x="225" y="175" width="10" height="25" fill="#4caf50" stroke="#333" stroke-width="1"/>
+  <line x1="225" y1="180" x2="215" y2="190" stroke="#333" stroke-width="1"/>
+  <line x1="235" y1="180" x2="245" y2="190" stroke="#333" stroke-width="1"/>
+  <line x1="225" y1="200" x2="220" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="235" y1="200" x2="240" y2="210" stroke="#333" stroke-width="1"/>
+  
+  <!-- Student 2 -->
+  <circle cx="260" cy="160" r="15" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  <rect x="255" y="175" width="10" height="25" fill="#ff9800" stroke="#333" stroke-width="1"/>
+  <line x1="255" y1="180" x2="245" y2="190" stroke="#333" stroke-width="1"/>
+  <line x1="265" y1="180" x2="275" y2="190" stroke="#333" stroke-width="1"/>
+  <line x1="255" y1="200" x2="250" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="265" y1="200" x2="270" y2="210" stroke="#333" stroke-width="1"/>
+  
+  <!-- Student 3 -->
+  <circle cx="290" cy="160" r="15" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  <rect x="285" y="175" width="10" height="25" fill="#9c27b0" stroke="#333" stroke-width="1"/>
+  <line x1="285" y1="180" x2="275" y2="190" stroke="#333" stroke-width="1"/>
+  <line x1="295" y1="180" x2="305" y2="190" stroke="#333" stroke-width="1"/>
+  <line x1="285" y1="200" x2="280" y2="210" stroke="#333" stroke-width="1"/>
+  <line x1="295" y1="200" x2="300" y2="210" stroke="#333" stroke-width="1"/>
+  
+  <!-- Classroom Elements -->
+  <rect x="70" y="180" width="100" height="50" fill="#a1887f" stroke="#333" stroke-width="1"/>
+  <rect x="80" y="190" width="80" height="30" fill="#d7ccc8" stroke="#333" stroke-width="1"/>
+  
+  <!-- Evacuation Plan on Wall -->
+  <rect x="180" y="70" width="40" height="30" fill="white" stroke="#333" stroke-width="1"/>
+  <line x1="185" y1="80" x2="215" y2="80" stroke="#333" stroke-width="1"/>
+  <line x1="185" y1="90" x2="215" y2="90" stroke="#333" stroke-width="1"/>
+  <text x="200" y="65" font-family="Arial" font-size="8" fill="#333" text-anchor="middle">EVACUATION PLAN</text>
+  
+  <!-- Title -->
+  <text x="200" y="30" font-family="Arial" font-size="20" fill="#333" text-anchor="middle" font-weight="bold">Fire Alarm</text>
+</svg>

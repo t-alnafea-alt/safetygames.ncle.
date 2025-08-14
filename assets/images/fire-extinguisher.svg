@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f5f5f5" rx="10" ry="10"/>
+  
+  <!-- Fire Extinguisher -->
+  <rect x="150" y="100" width="100" height="150" fill="#f44336" stroke="#333" stroke-width="3" rx="10" ry="10"/>
+  
+  <!-- Extinguisher Top -->
+  <rect x="175" y="80" width="50" height="20" fill="#d32f2f" stroke="#333" stroke-width="2" rx="5" ry="5"/>
+  
+  <!-- Nozzle/Hose -->
+  <path d="M175,90 Q150,70 120,90" stroke="#333" stroke-width="4" fill="none"/>
+  <rect x="110" y="85" width="15" height="10" fill="#333" stroke="#000" stroke-width="1" rx="2" ry="2"/>
+  
+  <!-- Safety Pin -->
+  <circle cx="190" cy="110" r="5" fill="#ffd700" stroke="#333" stroke-width="1"/>
+  <line x1="190" y1="105" x2="190" y2="115" stroke="#333" stroke-width="2"/>
+  <line x1="190" y1="110" x2="210" y2="110" stroke="#333" stroke-width="2"/>
+  
+  <!-- Pressure Gauge -->
+  <circle cx="200" cy="140" r="15" fill="white" stroke="#333" stroke-width="1"/>
+  <path d="M190,140 Q200,130 210,140" stroke="#4caf50" stroke-width="2" fill="none"/>
+  <path d="M190,140 Q200,150 210,140" stroke="#f44336" stroke-width="2" fill="none"/>
+  <line x1="200" y1="140" x2="210" y2="140" stroke="#333" stroke-width="1"/>
+  
+  <!-- Label -->
+  <rect x="170" y="170" width="60" height="40" fill="white" stroke="#333" stroke-width="1" rx="2" ry="2"/>
+  <text x="200" y="185" font-family="Arial" font-size="8" fill="#333" text-anchor="middle" font-weight="bold">FIRE</text>
+  <text x="200" y="195" font-family="Arial" font-size="8" fill="#333" text-anchor="middle" font-weight="bold">EXTINGUISHER</text>
+  <text x="200" y="205" font-family="Arial" font-size="8" fill="#333" text-anchor="middle">CLASS A-B-C</text>
+  
+  <!-- PASS Method Illustration -->
+  <!-- Pull -->
+  <circle cx="80" cy="80" r="25" fill="#e0e0e0" stroke="#333" stroke-width="1"/>
+  <text x="80" y="75" font-family="Arial" font-size="10" fill="#333" text-anchor="middle" font-weight="bold">P</text>
+  <text x="80" y="85" font-family="Arial" font-size="8" fill="#333" text-anchor="middle">PULL</text>
+  <path d="M60,90 Q80,100 100,90" stroke="#333" stroke-width="1" fill="none" stroke-dasharray="2,2"/>
+  
+  <!-- Aim -->
+  <circle cx="80" cy="140" r="25" fill="#e0e0e0" stroke="#333" stroke-width="1"/>
+  <text x="80" y="135" font-family="Arial" font-size="10" fill="#333" text-anchor="middle" font-weight="bold">A</text>
+  <text x="80" y="145" font-family="Arial" font-size="8" fill="#333" text-anchor="middle">AIM</text>
+  <line x1="100" y1="140" x2="120" y2="140" stroke="#333" stroke-width="1" stroke-dasharray="2,2"/>
+  
+  <!-- Squeeze -->
+  <circle cx="80" cy="200" r="25" fill="#e0e0e0" stroke="#333" stroke-width="1"/>
+  <text x="80" y="195" font-family="Arial" font-size="10" fill="#333" text-anchor="middle" font-weight="bold">S</text>
+  <text x="80" y="205" font-family="Arial" font-size="8" fill="#333" text-anchor="middle">SQUEEZE</text>
+  <path d="M100,200 Q110,190 120,200" stroke="#333" stroke-width="1" fill="none" stroke-dasharray="2,2"/>
+  
+  <!-- Sweep -->
+  <circle cx="80" cy="260" r="25" fill="#e0e0e0" stroke="#333" stroke-width="1"/>
+  <text x="80" y="255" font-family="Arial" font-size="10" fill="#333" text-anchor="middle" font-weight="bold">S</text>
+  <text x="80" y="265" font-family="Arial" font-size="8" fill="#333" text-anchor="middle">SWEEP</text>
+  <path d="M100,260 Q120,250 140,260 Q120,270 100,260" stroke="#333" stroke-width="1" fill="none" stroke-dasharray="2,2"/>
+  
+  <!-- Person Using Extinguisher -->
+  <circle cx="300" cy="120" r="20" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  <rect x="290" y="140" width="20" height="60" fill="#2196f3" stroke="#333" stroke-width="1"/>
+  <line x1="290" y1="150" x2="260" y2="130" stroke="#333" stroke-width="2"/>
+  <line x1="310" y1="150" x2="330" y2="170" stroke="#333" stroke-width="2"/>
+  <line x1="290" y1="200" x2="280" y2="240" stroke="#333" stroke-width="2"/>
+  <line x1="310" y1="200" x2="320" y2="240" stroke="#333" stroke-width="2"/>
+  
+  <!-- Small Fire -->
+  <path d="M330,220 Q340,200 350,220" fill="#f44336" stroke="#ff7043" stroke-width="1"/>
+  <path d="M335,215 Q340,205 345,215" fill="#ff9800" stroke="#ffab40" stroke-width="1"/>
+  <path d="M338,210 Q340,205 342,210" fill="#ffeb3b" stroke="#fff176" stroke-width="1"/>
+  
+  <!-- Extinguisher Spray -->
+  <path d="M260,130 Q290,170 330,210" stroke="#90caf9" stroke-width="3" fill="none" stroke-dasharray="5,3"/>
+  
+  <!-- Title -->
+  <text x="200" y="30" font-family="Arial" font-size="20" fill="#333" text-anchor="middle" font-weight="bold">Fire Extinguisher - PASS Method</text>
+</svg>

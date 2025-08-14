@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f5f5f5" rx="10" ry="10"/>
+  
+  <!-- Room Walls -->
+  <rect x="50" y="50" width="300" height="200" fill="#e0e0e0" stroke="#333" stroke-width="2"/>
+  
+  <!-- Door -->
+  <rect x="300" y="150" width="50" height="100" fill="#8d6e63" stroke="#5d4037" stroke-width="2"/>
+  <circle cx="310" cy="200" r="5" fill="#ffd700" stroke="#333" stroke-width="1"/>
+  
+  <!-- Exit Sign -->
+  <rect x="305" y="120" width="40" height="20" fill="#4caf50" stroke="#333" stroke-width="1" rx="2" ry="2"/>
+  <text x="325" y="135" font-family="Arial" font-size="12" fill="white" text-anchor="middle">EXIT</text>
+  
+  <!-- Smoke Layers -->
+  <rect x="50" y="50" width="300" height="40" fill="#9e9e9e" opacity="0.9"/>
+  <rect x="50" y="90" width="300" height="40" fill="#9e9e9e" opacity="0.7"/>
+  <rect x="50" y="130" width="300" height="40" fill="#9e9e9e" opacity="0.5"/>
+  <rect x="50" y="170" width="300" height="40" fill="#9e9e9e" opacity="0.3"/>
+  <rect x="50" y="210" width="300" height="40" fill="#9e9e9e" opacity="0.1"/>
+  
+  <!-- Smoke Swirls -->
+  <path d="M100,70 Q120,60 140,70 Q160,80 180,70" stroke="#757575" stroke-width="2" fill="none" opacity="0.8"/>
+  <path d="M200,90 Q220,80 240,90 Q260,100 280,90" stroke="#757575" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M120,110 Q140,100 160,110 Q180,120 200,110" stroke="#757575" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M220,130 Q240,120 260,130 Q280,140 300,130" stroke="#757575" stroke-width="2" fill="none" opacity="0.5"/>
+  
+  <!-- Person Crawling -->
+  <circle cx="150" cy="220" r="15" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  <ellipse cx="180" cy="220" rx="25" ry="10" fill="#2196f3" stroke="#333" stroke-width="1"/>
+  <line x1="155" y1="220" x2="165" y2="200" stroke="#333" stroke-width="2"/>
+  <line x1="205" y1="220" x2="215" y2="200" stroke="#333" stroke-width="2"/>
+  
+  <!-- Furniture -->
+  <rect x="80" y="150" width="60" height="30" fill="#a1887f" stroke="#333" stroke-width="1"/>
+  <rect x="200" y="150" width="40" height="60" fill="#a1887f" stroke="#333" stroke-width="1"/>
+  
+  <!-- Window -->
+  <rect x="100" y="70" width="40" height="40" fill="#90caf9" stroke="#333" stroke-width="1"/>
+  <line x1="120" y1="70" x2="120" y2="110" stroke="#333" stroke-width="1"/>
+  <line x1="100" y1="90" x2="140" y2="90" stroke="#333" stroke-width="1"/>
+  
+  <!-- Smoke Detector with Alert -->
+  <circle cx="250" cy="60" r="10" fill="white" stroke="#333" stroke-width="1"/>
+  <circle cx="250" cy="60" r="5" fill="#f44336"/>
+  <path d="M265,60 Q275,50 285,60" stroke="#333" stroke-width="1" fill="none"/>
+  <path d="M265,60 Q275,70 285,60" stroke="#333" stroke-width="1" fill="none"/>
+  
+  <!-- Instruction Arrows -->
+  <path d="M150,180 Q200,160 250,180" stroke="#4caf50" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+  <polygon points="250,180 240,175 245,185" fill="#4caf50"/>
+  
+  <!-- Title -->
+  <text x="200" y="30" font-family="Arial" font-size="20" fill="#333" text-anchor="middle" font-weight="bold">Smoke in Room - Stay Low and Crawl</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f5f5f5" rx="10" ry="10"/>
+  
+  <!-- Hand with Burn -->
+  <path d="M150,100 Q180,90 200,100 Q220,110 240,105 Q260,100 280,110 L290,150 Q270,160 250,155 Q230,150 210,160 Q190,170 170,165 L160,120 Z" fill="#ffcc80" stroke="#333" stroke-width="1"/>
+  
+  <!-- Fingers -->
+  <path d="M240,105 L250,70" stroke="#333" stroke-width="2" fill="none"/>
+  <path d="M260,100 L270,65" stroke="#333" stroke-width="2" fill="none"/>
+  <path d="M280,110 L290,75" stroke="#333" stroke-width="2" fill="none"/>
+  <path d="M220,110 L230,80" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <!-- Burn on Index Finger -->
+  <ellipse cx="250" cy="80" rx="10" ry="15" fill="#e57373" stroke="#c62828" stroke-width="1"/>
+  <ellipse cx="250" cy="80" rx="6" ry="10" fill="#ef5350"/>
+  <ellipse cx="250" cy="80" rx="3" ry="5" fill="#c62828"/>
+  
+  <!-- Running Water -->
+  <path d="M300,50 L350,50 L350,150 L300,150 Z" fill="#bbdefb" stroke="#1976d2" stroke-width="1"/>
+  
+  <!-- Water Faucet -->
+  <rect x="310" y="30" width="30" height="20" fill="#90a4ae" stroke="#333" stroke-width="1" rx="2" ry="2"/>
+  <path d="M325,50 L325,70" stroke="#78909c" stroke-width="4" fill="none"/>
+  
+  <!-- Water Droplets -->
+  <path d="M325,70 Q320,80 325,90 Q330,80 325,70" fill="#64b5f6" stroke="#1976d2" stroke-width="1"/>
+  <path d="M315,90 Q310,100 315,110 Q320,100 315,90" fill="#64b5f6" stroke="#1976d2" stroke-width="1"/>
+  <path d="M335,90 Q330,100 335,110 Q340,100 335,90" fill="#64b5f6" stroke="#1976d2" stroke-width="1"/>
+  <path d="M325,110 Q320,120 325,130 Q330,120 325,110" fill="#64b5f6" stroke="#1976d2" stroke-width="1"/>
+  
+  <!-- Hand Under Water (Outline) -->
+  <path d="M250,80 Q260,70 270,80" stroke="#1976d2" stroke-width="1" stroke-dasharray="3,3" fill="none"/>
+  
+  <!-- First Aid Instructions -->
+  <rect x="50" y="200" width="300" height="80" fill="#e3f2fd" stroke="#1976d2" stroke-width="2" rx="5" ry="5"/>
+  <text x="200" y="220" font-family="Arial" font-size="14" fill="#333" text-anchor="middle" font-weight="bold">Burn First Aid</text>
+  <text x="200" y="240" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">1. Cool the burn with cool (not cold) running water</text>
+  <text x="200" y="260" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">2. Continue for 10-15 minutes</text>
+  <text x="200" y="280" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">3. Cover with a clean, dry bandage</text>
+  
+  <!-- Do Not Use -->
+  <circle cx="80" cy="150" r="30" fill="#ffcdd2" stroke="#c62828" stroke-width="2"/>
+  <line x1="60" y1="130" x2="100" y2="170" stroke="#c62828" stroke-width="3"/>
+  <line x1="100" y1="130" x2="60" y2="170" stroke="#c62828" stroke-width="3"/>
+  
+  <!-- Butter/Oil Icon -->
+  <rect x="60" y="120" width="40" height="20" fill="#fff59d" stroke="#333" stroke-width="1" rx="2" ry="2"/>
+  <text x="80" y="135" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Butter</text>
+  
+  <!-- Ice Icon -->
+  <rect x="60" y="150" width="40" height="20" fill="#b3e5fc" stroke="#333" stroke-width="1" rx="2" ry="2"/>
+  <text x="80" y="165" font-family="Arial" font-size="10" fill="#333" text-anchor="middle">Ice</text>
+  
+  <!-- Title -->
+  <rect x="50" y="30" width="300" height="30" fill="#f44336" stroke="#c62828" stroke-width="2" rx="5" ry="5"/>
+  <text x="200" y="50" font-family="Arial" font-size="16" fill="white" text-anchor="middle" font-weight="bold">Minor Burn Treatment</text>
+  
+  <!-- Arrow pointing to burn -->
+  <path d="M150,50 Q200,40 240,80" stroke="#333" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="150" y="40" font-family="Arial" font-size="12" fill="#333">Burn Area</text>
+  
+  <!-- Arrow pointing to water treatment -->
+  <path d="M350,80 Q370,100 350,120" stroke="#333" stroke-width="1" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="360" y="100" font-family="Arial" font-size="12" fill="#333">Cool Water</text>
+  
+  <!-- Arrow Marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+  </defs>
+</svg>
